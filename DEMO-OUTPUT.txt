@@ -1,0 +1,49 @@
+$ python3 -m clothsy_style recommend --occasion work --season spring --style formal --budget 300
+Mode: mock (no API key needed) | occasion=work season=spring style=formal budget=300
+
+Outfit 1  score=22.55  total=$213
+  top        White Oxford Shirt (white)  $45
+  bottom     Black Slim Trousers (black)  $55
+  shoes      Black Leather Loafers (black)  $85
+  accessory  Brown Leather Belt (brown)  $28
+  Why: colours harmonise (neutrals anchor the accents); one shared style across all pieces: formal; every piece fits the occasion and season; inside budget at $213
+  Breakdown: {'occasion_season_style_fit': 18.0, 'colour_harmony': 2.55, 'shared_style': 1.0, 'budget': 1.0}
+
+Outfit 2  score=22.55  total=$206
+  top        White Oxford Shirt (white)  $45
+  bottom     Black Pleated Skirt (black)  $48
+  shoes      Black Leather Loafers (black)  $85
+  accessory  Brown Leather Belt (brown)  $28
+  Why: colours harmonise (neutrals anchor the accents); one shared style across all pieces: formal; every piece fits the occasion and season; inside budget at $206
+  Breakdown: {'occasion_season_style_fit': 18.0, 'colour_harmony': 2.55, 'shared_style': 1.0, 'budget': 1.0}
+
+Outfit 3  score=20.40  total=$225
+  top        White Oxford Shirt (white)  $45
+  bottom     Black Slim Trousers (black)  $55
+  shoes      White Minimal Sneakers (white)  $65
+  accessory  Black Tote Bag (black)  $60
+  Why: colours harmonise (neutrals anchor the accents); one shared style across all pieces: minimal; every piece fits the occasion and season; inside budget at $225
+  Breakdown: {'occasion_season_style_fit': 16.0, 'colour_harmony': 2.4, 'shared_style': 1.0, 'budget': 1.0}
+
+$ python3 -m clothsy_style wardrobe --own t01,b01 --occasion work --season spring
+Mode: mock | You own: White Oxford Shirt, Black Slim Trousers
+
+Outfit 1  score=15.55  total=$213
+  White Oxford Shirt, Black Slim Trousers, Black Leather Loafers, Brown Leather Belt
+  Why: colours harmonise (neutrals anchor the accents); one shared style across all pieces: formal; every piece fits the occasion and season
+
+Outfit 2  score=15.4  total=$225
+  White Oxford Shirt, Black Slim Trousers, White Minimal Sneakers, Black Tote Bag
+  Why: colours harmonise (neutrals anchor the accents); one shared style across all pieces: minimal; every piece fits the occasion and season
+
+Outfit 3  score=15.55  total=$206
+  White Oxford Shirt, Black Pleated Skirt, Black Leather Loafers, Brown Leather Belt
+  Why: colours harmonise (neutrals anchor the accents); one shared style across all pieces: formal; every piece fits the occasion and season
+
+Missing piece: White Minimal Sneakers (shoes, $65) — You own no shoes; this one fits the most of your pieces.
+
+$ python3 -m unittest discover -s tests
+----------------------------------------------------------------------
+Ran 18 tests in 0.859s
+
+OK
